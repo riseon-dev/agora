@@ -1,0 +1,17 @@
+{
+    "name": "@agora/huginn-evaluator",
+    "version": "0.1.0",
+    "description": "Huginn rule evaluator library",
+    "scripts": {
+        "build": "cargo build --release",
+        "test": "cargo test",
+        "lint": "cargo clippy -- -D warnings",
+        "clean": "cargo clean"
+    },
+    "keywords": [
+        "huginn",
+        "evaluator",
+        "library",
+        "rust"
+    ]
+}
