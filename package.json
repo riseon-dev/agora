@@ -1,0 +1,25 @@
+{
+  "name": "awesome-monorepo",
+
+  "workspaces": [
+    "services/*",
+    "libraries/*"
+  ],
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "prettier": "^3.6.2",
+    "turbo": "latest"
+  },
+  "engines": {
+    "node": ">=24.3.0"
+  },
+  "packageManager": "pnpm@10.11.0"
+}
