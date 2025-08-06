@@ -1,5 +1,5 @@
 [workspace]
-members = ["services/api", "libraries/huginn-evaluator"]
+members = ["services/api"]
 resolver = "3"
 
 [workspace.dependencies]
